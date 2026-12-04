@@ -87,7 +87,7 @@ O material suplementar da pesquisa está organizado nos seguintes componentes:
 | kit-coleta/coleta/C1/ a C12/ | Códigos originais e registros individuais |
 | kit-coleta/coleta/manifesto.csv | Manifesto de integridade dos arquivos |
 | kit-coleta/coleta-codex.mjs | Script utilizado na coleta |
-| kit-coleta/LEIA-ME.md | Documentação do procedimento de coleta |
+| kit-coleta/README.md | Documentação do procedimento de coleta |
 | README.md | Documentação principal do repositório |
 | CITATION.cff | Informações para citação acadêmica |
 
@@ -262,7 +262,7 @@ The supplementary research materials are organized into the following components
 | kit-coleta/coleta/C1/ to C12/ | Original code and individual generation records |
 | kit-coleta/coleta/manifesto.csv | File integrity manifest |
 | kit-coleta/coleta-codex.mjs | Data collection script |
-| kit-coleta/LEIA-ME.md | Data collection documentation |
+| kit-coleta/README.md | Data collection documentation |
 | README.md | Main repository documentation |
 | CITATION.cff | Academic citation information |
 
