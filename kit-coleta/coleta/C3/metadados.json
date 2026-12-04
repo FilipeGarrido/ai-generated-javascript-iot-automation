@@ -1,0 +1,30 @@
+{
+  "codigo": "C3",
+  "arquivo": "C3.js",
+  "cenario": "1 – MQTT",
+  "geracao": 3,
+  "inicio": "2026-11-12T10:02:46-03:00",
+  "fim": "2026-11-12T10:03:00-03:00",
+  "fusoHorario": "America/Sao_Paulo",
+  "interface": "Codex CLI, modo não interativo (codex exec)",
+  "versaoCodex": "codex-cli 0.167.2",
+  "modelo": "gpt-6-luna",
+  "esforcoRaciocinio": "medium",
+  "sandbox": "read-only (sem gravação de arquivos e sem rede para o agente)",
+  "sessao": "isolada: --ephemeral, pasta temporária nova e vazia, sem git, sem AGENTS.md",
+  "contextoPrevio": "nenhum arquivo fornecido; apenas o prompt",
+  "argumentos": "codex exec --json --ephemeral --skip-git-repo-check --sandbox read-only -m gpt-6-luna -c model_reasoning_effort=medium -o resposta-final.md -",
+  "sha256Prompt": "a4c5a8dc544dd4abc3fe550fe6de443188ccef77eff5fc11865b416531129b16",
+  "sha256RespostaIntegral": "91cb58393f2b4578cd7e35fbb3829f6fb07c62f8d178806822ee82b54e9ea37b",
+  "extracao": "resposta sem bloco cercado; arquivo = resposta integral",
+  "linhas": 91,
+  "sha256Codigo": "91cb58393f2b4578cd7e35fbb3829f6fb07c62f8d178806822ee82b54e9ea37b",
+  "arquivosCriadosPeloAgente": [],
+  "codigoSaida": 0,
+  "sistema": "Windows_NT 10.0.26200 (x64)",
+  "versaoNodeLocal": "v24.14.1",
+  "configToml": {
+    "caminho": "C:\\Users\\USER\\.codex\\config.toml",
+    "sha256": "d53cc10ce75f306e53d6d0076f269c71b718337abfed3a1be9a33e1b61296e11"
+  }
+}
