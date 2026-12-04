@@ -1,0 +1,16 @@
+Licensing / Licenciamento
+Copyright (c) 2026 Filipe Lorençon Garrido (only for rights held / apenas quanto aos direitos detidos).
+
+- **MIT:** applies to the `kit-coleta/coleta-codex.mjs` script and JavaScript files C1–C12, solely to the extent that the author holds rights that can be licensed.
+- **CC BY 4.0:** applies to the researcher's original documentation and prompts, as well as original contributions to the organization of the corpus, to the extent of licensable rights.
+
+C1–C12 are AI-generated outputs, not programming works attributed to the researcher. These licenses do not grant third-party rights or automatically extend to complete responses, event logs, metadata, or other third-party records. See LICENSES/MIT.txt, and LICENSES/CC-BY-4.0.txt.
+
+- **MIT:** aplica-se ao script `kit-coleta/coleta-codex.mjs` e aos arquivos JavaScript C1–C12, exclusivamente na medida em que o autor detenha direitos que possa licenciar.
+- **CC BY 4.0:** aplica-se à documentação e aos prompts de autoria do pesquisador, bem como às contribuições autorais na organização do corpus, na medida dos direitos licenciáveis.
+
+Os códigos C1–C12 são saídas de inteligência artificial, não obras de programação atribuídas ao pesquisador. As licenças não concedem direitos de terceiros nem se estendem automaticamente a respostas integrais, eventos, metadados ou outros registros de terceiros. Consulte LICENSES/MIT.txt e LICENSES/CC-BY-4.0.txt.
+
+Official license texts / Textos oficiais:
+https://opensource.org/license/mit
+https://creativecommons.org/licenses/by/4.0/legalcode.en
