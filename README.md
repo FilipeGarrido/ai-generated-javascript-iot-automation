@@ -1,4 +1,12 @@
 # AI-Generated JavaScript Code: A Theoretical Analysis for IoT and Automation
+![JavaScript](https://img.shields.io/badge/JavaScript-ES-F7DF1E?logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-24.14.1-339933?logo=nodedotjs)
+![MQTT](https://img.shields.io/badge/MQTT.js-v5-660099)
+![Codex](https://img.shields.io/badge/Codex_CLI-0.167.2-black)
+![Research](https://img.shields.io/badge/Research-Academic-blue)
+![UTFPR](https://img.shields.io/badge/UTFPR-2026-yellow)
+![Corpus](https://img.shields.io/badge/Corpus-12_samples-blue)
+![Analysis](https://img.shields.io/badge/Analysis-Static-blue)
 
 **Languages / Idiomas:** [Português (pt-BR)](#português-pt-br) | [English (en-US)](#english-en-us)
 
