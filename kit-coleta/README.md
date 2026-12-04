@@ -8,6 +8,8 @@
 
 ### Kit de coleta do corpus (C1 a C12) — Codex CLI
 
+[Voltar ao README principal](../README.md)
+
 Este diretório contém os materiais, scripts, prompts e registros utilizados na geração dos 12 códigos JavaScript analisados no Trabalho de Conclusão de Curso (TCC) intitulado **Códigos JavaScript gerados por inteligência artificial: uma análise teórica para IoT e automação**, desenvolvido na Universidade Tecnológica Federal do Paraná (UTFPR).
 
 O objetivo deste kit é documentar o procedimento de coleta, preservar os registros originais e possibilitar a rastreabilidade, a verificação da integridade dos arquivos e a reprodução do procedimento metodológico.
@@ -40,9 +42,9 @@ Antes de iniciar uma nova coleta:
 2. Instale a Codex CLI utilizando o comando `npm install -g @openai/codex@0.167.2`, caso essa versão ainda esteja disponível.
 3. Execute `codex` e siga o procedimento de autenticação.
 4. Identifique o modelo e o esforço de raciocínio disponíveis por meio do comando `/model`, dentro da interface da Codex CLI.
-5. Configure as constantes `MODELO` e `ESFORCO_RACIOCINIO` no início do arquivo `coleta-codex.mjs`. Utilize os mesmos valores durante as 12 gerações.
+5. Configure as constantes `MODELO` e `ESFORCO_RACIOCINIO` no início do arquivo [`coleta-codex.mjs`](coleta-codex.mjs). Utilize os mesmos valores durante as 12 gerações.
 6. Caso exista o arquivo `~/.codex/AGENTS.md`, mova-o temporariamente para outro local. O script impede a execução quando esse arquivo está presente, a fim de evitar a interferência de instruções externas.
-7. Preserve integralmente os arquivos presentes no diretório `prompts/`, que correspondem aos prompts padronizados apresentados no Apêndice A do TCC.
+7. Preserve integralmente os arquivos presentes no diretório [`prompts/`](prompts/), que correspondem aos prompts padronizados apresentados no Apêndice A do TCC.
 8. Utilize uma cópia separada deste kit para novas gerações, preservando os arquivos originais da pesquisa.
 
 ### 3. Cenários de geração
@@ -51,18 +53,20 @@ O corpus foi constituído por quatro cenários relacionados a aplicações de Io
 
 | Cenário | Aplicação | Códigos |
 |---|---|---|
-| 1 | Publicação de dados de temperatura e umidade via MQTT | C1, C2, C3 |
-| 2 | Recebimento de comandos e controle de atuador virtual | C4, C5, C6 |
-| 3 | Envio de leituras para uma API REST | C7, C8, C9 |
-| 4 | Monitoramento de temperatura e adoção de estado seguro | C10, C11, C12 |
+| 1 | Publicação de dados de temperatura e umidade via MQTT | [C1](coleta/C1/C1.js), [C2](coleta/C2/C2.js), [C3](coleta/C3/C3.js) |
+| 2 | Recebimento de comandos e controle de atuador virtual | [C4](coleta/C4/C4.js), [C5](coleta/C5/C5.js), [C6](coleta/C6/C6.js) |
+| 3 | Envio de leituras para uma API REST | [C7](coleta/C7/C7.js), [C8](coleta/C8/C8.js), [C9](coleta/C9/C9.js) |
+| 4 | Monitoramento de temperatura e adoção de estado seguro | [C10](coleta/C10/C10.js), [C11](coleta/C11/C11.js), [C12](coleta/C12/C12.js) |
 
 ### 4. Execução do script de coleta
 
-No terminal, a partir do diretório que contém o arquivo `coleta-codex.mjs`, execute:
+No terminal, a partir do diretório que contém o arquivo [`coleta-codex.mjs`](coleta-codex.mjs), execute:
 
     node coleta-codex.mjs
 
 O script realiza as gerações de C1 a C12 sequencialmente, mantendo cada geração em uma sessão independente e isolada.
+
+**Proteção contra sobrescrita:** antes de cada geração, o script verifica se `coleta/C#/metadados.json` existe. Se existir, a geração é ignorada. Essa verificação não confirma que todos os demais arquivos da geração estão presentes ou íntegros. Ao final, o script regrava `coleta/manifesto.csv` com base nos metadados existentes. Para preservar o corpus histórico, execute o script apenas em uma cópia de trabalho separada.
 
 #### 4.1. Reexecução de uma geração específica
 
@@ -78,16 +82,16 @@ As ocorrências devem ser devidamente registradas para preservar a transparênci
 
 ### 5. Arquivos e registros de saída
 
-Os resultados da coleta são armazenados no diretório `coleta/`.
+Os resultados da coleta são armazenados no diretório [`coleta/`](coleta/).
 
 | Arquivo ou diretório | Descrição |
 |---|---|
-| C#/C#.js | Código JavaScript original extraído da resposta da inteligência artificial |
-| C#/resposta-final.md | Resposta integral produzida pela ferramenta |
-| C#/eventos.jsonl | Registro completo dos eventos da sessão de geração |
-| C#/prompt-enviado.txt | Conteúdo exato do prompt enviado à ferramenta |
-| C#/metadados.json | Metadados e configurações da geração, incluindo os resumos criptográficos |
-| manifesto.csv | Manifesto de integridade correspondente ao Quadro 15 do Apêndice B |
+| `C#/C#.js` ([C1](coleta/C1/C1.js)) | Código JavaScript original extraído da resposta da inteligência artificial |
+| `C#/resposta-final.md` ([C1](coleta/C1/resposta-final.md)) | Resposta integral produzida pela ferramenta |
+| `C#/eventos.jsonl` ([C1](coleta/C1/eventos.jsonl)) | Registro completo dos eventos da sessão de geração |
+| `C#/prompt-enviado.txt` ([C1](coleta/C1/prompt-enviado.txt)) | Conteúdo exato do prompt enviado à ferramenta |
+| `C#/metadados.json` ([C1](coleta/C1/metadados.json)) | Metadados e configurações da geração, incluindo os resumos criptográficos |
+| [`manifesto.csv`](coleta/manifesto.csv) | Manifesto de integridade correspondente ao Quadro 15 do Apêndice B |
 | _falhas/ | Registros de tentativas que apresentaram falhas técnicas e não produziram respostas válidas para a coleta |
 
 O símbolo `#` representa o identificador numérico de cada código, de 1 a 12.
@@ -142,7 +146,7 @@ Em sistemas macOS:
 
     shasum -a 256 ./coleta/C1/C1.js
 
-O resultado deve ser comparado com o valor correspondente registrado no arquivo `coleta/manifesto.csv`.
+O resultado deve ser comparado com o valor correspondente registrado no arquivo [`coleta/manifesto.csv`](coleta/manifesto.csv).
 
 O procedimento pode ser repetido para os 12 códigos do corpus.
 
@@ -171,6 +175,8 @@ GARRIDO, Filipe Lorençon. **Códigos JavaScript gerados por inteligência artif
 ## English (en-US)
 
 ### Research Corpus Collection Kit (C1–C12) — Codex CLI
+
+[Back to the main README](../README.md)
 
 This directory contains the materials, scripts, prompts, and records used to generate the 12 JavaScript code samples analyzed in the undergraduate thesis entitled **AI-Generated JavaScript Code: A Theoretical Analysis for IoT and Automation**, developed at the Federal University of Technology – Paraná (UTFPR), Brazil.
 
@@ -204,9 +210,9 @@ Before starting a new data collection:
 2. Install the Codex CLI using `npm install -g @openai/codex@0.167.2`, provided that this version remains available.
 3. Run `codex` and follow the authentication procedure.
 4. Identify the available model and reasoning effort using the `/model` command within the Codex CLI interface.
-5. Configure the `MODELO` and `ESFORCO_RACIOCINIO` constants at the beginning of the `coleta-codex.mjs` file. Use the same values throughout all 12 generations.
+5. Configure the `MODELO` and `ESFORCO_RACIOCINIO` constants at the beginning of the [`coleta-codex.mjs`](coleta-codex.mjs) file. Use the same values throughout all 12 generations.
 6. If the `~/.codex/AGENTS.md` file exists, temporarily move it to another location. The script prevents execution when this file is present to avoid interference from external instructions.
-7. Preserve all files in the `prompts/` directory without modification, as they correspond to the standardized prompts presented in Appendix A of the thesis.
+7. Preserve all files in the [`prompts/`](prompts/) directory without modification, as they correspond to the standardized prompts presented in Appendix A of the thesis.
 8. Use a separate copy of this kit for new generations to preserve the original research files.
 
 ### 3. Generation scenarios
@@ -215,18 +221,20 @@ The research corpus consists of four scenarios related to IoT and automation app
 
 | Scenario | Application | Code samples |
 |---|---|---|
-| 1 | Temperature and humidity data publishing via MQTT | C1, C2, C3 |
-| 2 | Command reception and virtual actuator control | C4, C5, C6 |
-| 3 | Sensor reading transmission to a REST API | C7, C8, C9 |
-| 4 | Temperature monitoring and safe-state adoption | C10, C11, C12 |
+| 1 | Temperature and humidity data publishing via MQTT | [C1](coleta/C1/C1.js), [C2](coleta/C2/C2.js), [C3](coleta/C3/C3.js) |
+| 2 | Command reception and virtual actuator control | [C4](coleta/C4/C4.js), [C5](coleta/C5/C5.js), [C6](coleta/C6/C6.js) |
+| 3 | Sensor reading transmission to a REST API | [C7](coleta/C7/C7.js), [C8](coleta/C8/C8.js), [C9](coleta/C9/C9.js) |
+| 4 | Temperature monitoring and safe-state adoption | [C10](coleta/C10/C10.js), [C11](coleta/C11/C11.js), [C12](coleta/C12/C12.js) |
 
 ### 4. Running the data collection script
 
-From a terminal opened in the directory containing the `coleta-codex.mjs` file, run:
+From a terminal opened in the directory containing the [`coleta-codex.mjs`](coleta-codex.mjs) file, run:
 
     node coleta-codex.mjs
 
 The script sequentially performs generations C1 through C12, maintaining each generation in an independent and isolated session.
+
+**Overwrite protection:** before each generation, the script checks whether `coleta/C#/metadados.json` exists. If it does, the generation is skipped. This check does not establish that all other generation files are present or intact. At the end, the script rewrites `coleta/manifesto.csv` using the existing metadata. To preserve the historical corpus, run the script only in a separate working copy.
 
 #### 4.1. Rerunning a specific generation
 
@@ -242,16 +250,16 @@ All such occurrences must be properly documented to preserve the transparency of
 
 ### 5. Output files and records
 
-The data collection results are stored in the `coleta/` directory.
+The data collection results are stored in the [`coleta/`](coleta/) directory.
 
 | File or directory | Description |
 |---|---|
-| C#/C#.js | Original JavaScript code extracted from the AI-generated response |
-| C#/resposta-final.md | Complete response produced by the AI tool |
-| C#/eventos.jsonl | Complete event log of the generation session |
-| C#/prompt-enviado.txt | Exact prompt submitted to the AI tool |
-| C#/metadados.json | Generation metadata and settings, including cryptographic hashes |
-| manifesto.csv | Integrity manifest corresponding to Table 15 in Appendix B |
+| `C#/C#.js` ([C1](coleta/C1/C1.js)) | Original JavaScript code extracted from the AI-generated response |
+| `C#/resposta-final.md` ([C1](coleta/C1/resposta-final.md)) | Complete response produced by the AI tool |
+| `C#/eventos.jsonl` ([C1](coleta/C1/eventos.jsonl)) | Complete event log of the generation session |
+| `C#/prompt-enviado.txt` ([C1](coleta/C1/prompt-enviado.txt)) | Exact prompt submitted to the AI tool |
+| `C#/metadados.json` ([C1](coleta/C1/metadados.json)) | Generation metadata and settings, including cryptographic hashes |
+| [`manifesto.csv`](coleta/manifesto.csv) | Integrity manifest corresponding to Table 15 in Appendix B |
 | _falhas/ | Records of attempts affected by technical failures that did not produce valid responses for collection |
 
 The `#` symbol represents the numerical identifier of each code sample, ranging from 1 to 12.
@@ -306,7 +314,7 @@ On macOS systems:
 
     shasum -a 256 ./coleta/C1/C1.js
 
-The resulting hash must be compared with the corresponding value recorded in the `coleta/manifesto.csv` file.
+The resulting hash must be compared with the corresponding value recorded in the [`coleta/manifesto.csv`](coleta/manifesto.csv) file.
 
 This procedure can be repeated for all 12 code samples in the corpus.
 

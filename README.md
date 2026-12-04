@@ -38,10 +38,10 @@ Foram analisados 12 códigos JavaScript, gerados a partir de quatro prompts padr
 
 | Cenário | Aplicação | Códigos |
 |---|---|---|
-| 1 | Publicação de dados de temperatura e umidade via MQTT | C1, C2, C3 |
-| 2 | Recebimento de comandos e controle de atuador virtual | C4, C5, C6 |
-| 3 | Envio de leituras para uma API REST | C7, C8, C9 |
-| 4 | Monitoramento de temperatura e adoção de estado seguro | C10, C11, C12 |
+| 1 | Publicação de dados de temperatura e umidade via MQTT | [C1](kit-coleta/coleta/C1/C1.js), [C2](kit-coleta/coleta/C2/C2.js), [C3](kit-coleta/coleta/C3/C3.js) |
+| 2 | Recebimento de comandos e controle de atuador virtual | [C4](kit-coleta/coleta/C4/C4.js), [C5](kit-coleta/coleta/C5/C5.js), [C6](kit-coleta/coleta/C6/C6.js) |
+| 3 | Envio de leituras para uma API REST | [C7](kit-coleta/coleta/C7/C7.js), [C8](kit-coleta/coleta/C8/C8.js), [C9](kit-coleta/coleta/C9/C9.js) |
+| 4 | Monitoramento de temperatura e adoção de estado seguro | [C10](kit-coleta/coleta/C10/C10.js), [C11](kit-coleta/coleta/C11/C11.js), [C12](kit-coleta/coleta/C12/C12.js) |
 
 Os códigos foram preservados sem correções posteriores, permitindo analisar as características, inconsistências e limitações das respostas originais da inteligência artificial.
 
@@ -81,15 +81,15 @@ O material suplementar da pesquisa está organizado nos seguintes componentes:
 
 | Arquivo ou diretório | Descrição |
 |---|---|
-| kit-coleta/ | Material suplementar da pesquisa |
-| kit-coleta/prompts/ | Quatro prompts padronizados |
-| kit-coleta/coleta/ | Registros das 12 gerações |
-| kit-coleta/coleta/C1/ a C12/ | Códigos originais e registros individuais |
-| kit-coleta/coleta/manifesto.csv | Manifesto de integridade dos arquivos |
-| kit-coleta/coleta-codex.mjs | Script utilizado na coleta |
-| kit-coleta/LEIA-ME.md | Documentação do procedimento de coleta |
-| README.md | Documentação principal do repositório |
-| CITATION.cff | Informações para citação acadêmica |
+| [`kit-coleta/`](kit-coleta/) | Material suplementar da pesquisa |
+| [`kit-coleta/prompts/`](kit-coleta/prompts/) | Quatro prompts padronizados |
+| [`kit-coleta/coleta/`](kit-coleta/coleta/) | Registros das 12 gerações |
+| [`kit-coleta/coleta/C1/`](kit-coleta/coleta/C1/) a [`C12/`](kit-coleta/coleta/C12/) | Códigos originais e registros individuais |
+| [`kit-coleta/coleta/manifesto.csv`](kit-coleta/coleta/manifesto.csv) | Manifesto de integridade dos arquivos |
+| [`kit-coleta/coleta-codex.mjs`](kit-coleta/coleta-codex.mjs) | Script utilizado na coleta |
+| [`kit-coleta/README.md`](kit-coleta/README.md) | Documentação do procedimento de coleta |
+| [`README.md`](README.md) | Documentação principal do repositório |
+| [`CITATION.cff`](CITATION.cff) | Informações para citação acadêmica |
 
 Os registros individuais incluem os códigos JavaScript, os prompts enviados, as respostas da ferramenta, os eventos de geração e os respectivos metadados.
 
@@ -99,7 +99,7 @@ Os quatro prompts foram elaborados previamente para padronizar as condições de
 
 Cada prompt estabelece requisitos específicos relacionados à linguagem, ao ambiente de execução, às bibliotecas permitidas, à validação de entradas, à segurança, ao tratamento de falhas e às condições de encerramento.
 
-Os prompts originais estão disponíveis no diretório `kit-coleta/prompts/`.
+Os prompts originais estão disponíveis no diretório [`kit-coleta/prompts/`](kit-coleta/prompts/).
 
 ### 6. Reprodutibilidade e rastreabilidade
 
@@ -107,7 +107,7 @@ Para reproduzir o procedimento metodológico:
 
 1. Consulte os prompts originais.
 2. Verifique as configurações e os metadados registrados durante a coleta.
-3. Consulte o script `coleta-codex.mjs` e sua documentação.
+3. Consulte o script [`coleta-codex.mjs`](kit-coleta/coleta-codex.mjs) e sua [documentação](kit-coleta/README.md).
 4. Utilize, quando disponíveis, as mesmas versões e configurações das ferramentas.
 5. Realize três gerações independentes para cada cenário, em sessões isoladas.
 6. Preserve as respostas originais, sem correções posteriores.
@@ -183,7 +183,10 @@ Os códigos analisados foram gerados por inteligência artificial. A contribuiç
 
 ### 12. Licença
 
-As condições de licenciamento dos materiais serão informadas no arquivo LICENSE após sua definição.
+- **MIT:** aplica-se ao script `kit-coleta/coleta-codex.mjs` e aos arquivos JavaScript C1–C12, exclusivamente na medida em que o autor detenha direitos que possa licenciar.
+- **CC BY 4.0:** aplica-se à documentação e aos prompts de autoria do pesquisador, bem como às contribuições autorais na organização do corpus, na medida dos direitos licenciáveis.
+
+Os códigos C1–C12 são saídas de inteligência artificial, não obras de programação atribuídas ao pesquisador. As licenças não concedem direitos de terceiros nem se estendem automaticamente a respostas integrais, eventos, metadados ou outros registros de terceiros. Consulte [LICENSE](LICENSE), [MIT](LICENSES/MIT.txt) e [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
 
 ---
 
@@ -213,10 +216,10 @@ The research corpus consists of 12 JavaScript code samples generated from four s
 
 | Scenario | Application | Code samples |
 |---|---|---|
-| 1 | Temperature and humidity data publishing via MQTT | C1, C2, C3 |
-| 2 | Command reception and virtual actuator control | C4, C5, C6 |
-| 3 | Sensor data transmission to a REST API | C7, C8, C9 |
-| 4 | Temperature monitoring and safe-state adoption | C10, C11, C12 |
+| 1 | Temperature and humidity data publishing via MQTT | [C1](kit-coleta/coleta/C1/C1.js), [C2](kit-coleta/coleta/C2/C2.js), [C3](kit-coleta/coleta/C3/C3.js) |
+| 2 | Command reception and virtual actuator control | [C4](kit-coleta/coleta/C4/C4.js), [C5](kit-coleta/coleta/C5/C5.js), [C6](kit-coleta/coleta/C6/C6.js) |
+| 3 | Sensor data transmission to a REST API | [C7](kit-coleta/coleta/C7/C7.js), [C8](kit-coleta/coleta/C8/C8.js), [C9](kit-coleta/coleta/C9/C9.js) |
+| 4 | Temperature monitoring and safe-state adoption | [C10](kit-coleta/coleta/C10/C10.js), [C11](kit-coleta/coleta/C11/C11.js), [C12](kit-coleta/coleta/C12/C12.js) |
 
 The generated code samples were preserved without subsequent corrections, allowing the original characteristics, inconsistencies, and limitations of the AI-generated responses to be examined.
 
@@ -256,15 +259,15 @@ The supplementary research materials are organized into the following components
 
 | File or directory | Description |
 |---|---|
-| kit-coleta/ | Supplementary research materials |
-| kit-coleta/prompts/ | Four standardized prompts |
-| kit-coleta/coleta/ | Records of the 12 generations |
-| kit-coleta/coleta/C1/ to C12/ | Original code and individual generation records |
-| kit-coleta/coleta/manifesto.csv | File integrity manifest |
-| kit-coleta/coleta-codex.mjs | Data collection script |
-| kit-coleta/LEIA-ME.md | Data collection documentation |
-| README.md | Main repository documentation |
-| CITATION.cff | Academic citation information |
+| [`kit-coleta/`](kit-coleta/) | Supplementary research materials |
+| [`kit-coleta/prompts/`](kit-coleta/prompts/) | Four standardized prompts |
+| [`kit-coleta/coleta/`](kit-coleta/coleta/) | Records of the 12 generations |
+| [`kit-coleta/coleta/C1/`](kit-coleta/coleta/C1/) to [`C12/`](kit-coleta/coleta/C12/) | Original code and individual generation records |
+| [`kit-coleta/coleta/manifesto.csv`](kit-coleta/coleta/manifesto.csv) | File integrity manifest |
+| [`kit-coleta/coleta-codex.mjs`](kit-coleta/coleta-codex.mjs) | Data collection script |
+| [`kit-coleta/README.md`](kit-coleta/README.md) | Data collection documentation |
+| [`README.md`](README.md) | Main repository documentation |
+| [`CITATION.cff`](CITATION.cff) | Academic citation information |
 
 Individual generation records include the JavaScript code, submitted prompts, AI responses, generation events, and associated metadata.
 
@@ -274,7 +277,7 @@ Four standardized prompts were previously designed to establish consistent code 
 
 Each prompt specifies requirements concerning the programming language, runtime environment, permitted libraries, input validation, security, failure handling, and shutdown procedures.
 
-The original prompts are available in the `kit-coleta/prompts/` directory.
+The original prompts are available in the [`kit-coleta/prompts/`](kit-coleta/prompts/) directory.
 
 ### 6. Reproducibility and traceability
 
@@ -282,7 +285,7 @@ To replicate the methodological procedure:
 
 1. Review the original prompts.
 2. Examine the recorded generation settings and metadata.
-3. Review the `coleta-codex.mjs` script and its documentation.
+3. Review the [`coleta-codex.mjs`](kit-coleta/coleta-codex.mjs) script and its [documentation](kit-coleta/README.md).
 4. Use the same tool versions and settings whenever available.
 5. Perform three independent generations for each scenario in isolated sessions.
 6. Preserve the original responses without subsequent corrections.
@@ -358,4 +361,7 @@ The analyzed code samples were generated by artificial intelligence. The author'
 
 ### 12. License
 
-Licensing terms will be specified in the LICENSE file once established.
+- **MIT:** applies to the `kit-coleta/coleta-codex.mjs` script and JavaScript files C1–C12, solely to the extent that the author holds rights that can be licensed.
+- **CC BY 4.0:** applies to the researcher's original documentation and prompts, as well as original contributions to the organization of the corpus, to the extent of licensable rights.
+
+C1–C12 are AI-generated outputs, not programming works attributed to the researcher. These licenses do not grant third-party rights or automatically extend to complete responses, event logs, metadata, or other third-party records. See [LICENSE](LICENSE), [MIT](LICENSES/MIT.txt), and [CC BY 4.0](LICENSES/CC-BY-4.0.txt).
