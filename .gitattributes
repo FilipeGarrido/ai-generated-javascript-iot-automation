@@ -1,0 +1,3 @@
+# Preserve the original research corpus byte-for-byte
+kit-coleta/coleta/** -text
+kit-coleta/prompts/** -text
