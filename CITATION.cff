@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this repository in your research, please cite it using the following metadata."
+
+title: "Códigos JavaScript gerados por inteligência artificial: uma análise teórica para IoT e automação"
+
+type: dataset
+version: "1.0.0"
+
+authors:
+  - family-names: "Garrido"
+    given-names: "Filipe Lorençon"
+    affiliation: "Federal University of Technology - Paraná (UTFPR)"
+
+abstract: >
+  Supplementary research materials, standardized prompts,
+  generation records, and AI-generated JavaScript code
+  analyzed through qualitative static inspection in the
+  context of IoT and automation.
+
+keywords:
+  - Artificial Intelligence
+  - JavaScript
+  - Internet of Things
+  - Automation
+  - Code Generation
+  - Static Analysis
+  - Software Quality
+  - MQTT
+  - Node.js
+  - Reproducibility
